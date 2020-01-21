@@ -1,0 +1,17 @@
+#!/bin/bash
+echo "start programming..."
+echo $( dirname "$0"  )
+TEST = cd $( "$( dirname "$0"  )")
+echo $TEST
+echo TEST && pwd
+
+cd $1
+DIR="$( cd "$( dirname "$0"  )" && pwd  )"
+cd $DIR
+a=0
+for i in `ls -R | grep "loading*"`
+do
+        echo $i
+        cp $i ~/desktop/loading/loading_${a}.png
+        a=`expr ${a} + 1`
+done
