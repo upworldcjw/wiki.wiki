@@ -1,5 +1,6 @@
 ## EGLContext 存在多个版本
-遇到典型问题： android.opengl.EGLContext cannot be cast to javax.microedition.khronos.egl.EGLContext
+遇到典型问题： android.opengl.EGLContext cannot be cast to javax.microedition.khronos.egl.EGLContext。这一点和iOS开发中区别很大。iOS GLContext创建非常简洁，这个和iOS硬件闭环有一定关系。android硬件多样性，采用EGL管理。EGL版本也在迭代，导致EGL14 创建的EGLContext 和 EGL10创建的EGLContext是不同实例。
+ 所以在多线程共享纹理的时候需要注意，保证两个线程的EGLContext版本一致。
 
 ### EGL10创建的EGLContext 
 javax.microedition.khronos.egl.EGLContext 是EGL10创建的gles context
