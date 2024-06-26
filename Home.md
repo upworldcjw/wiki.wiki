@@ -18,5 +18,8 @@ Welcome to the wiki wiki!
  [SSIM MSE PSNR介绍](https://github.com/upworldcjw/wiki/wiki/SSIM-MSE-PSNR%E4%BB%8B%E7%BB%8D)
 
 
+ [Android GLES踩坑](https://github.com/upworldcjw/wiki/wiki/Android-OpenGL%E5%BC%80%E5%8F%91%E8%B8%A9%E5%9D%91)
+
+
 
 
